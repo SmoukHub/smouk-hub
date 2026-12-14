@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>SMOUK HUB</title>
+
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #101010;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 480px;
+  margin: auto;
+  padding: 25px 18px;
+}
+
+.logo {
+  text-align: center;
+  margin: 35px 0 12px;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.logo span {
+  color: #ff6a00;
+}
+
+.line {
+  width: 65px;
+  height: 3px;
+  background: #ff6a00;
+  margin: 15px auto;
+  border-radius: 5px;
+  box-shadow: 0 0 15px #ff6a00;
+}
+
+.subtitle {
+  text-align: center;
+  color: #888;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.hero {
+  margin-top: 40px;
+  padding: 28px 20px;
+  border: 1px solid #292929;
+  border-radius: 18px;
+  background: linear-gradient(145deg,#202020,#111);
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.section-title {
+  margin: 30px 0 15px;
+  font-size: 17px;
+  letter-spacing: 1px;
+}
+
+.card {
+  padding: 19px;
+  margin-bottom: 12px;
+  background: #191919;
+  border: 1px solid #292929;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: .2s;
+}
+
+.card:active {
+  transform: scale(.97);
+  border-color: #ff6a00;
+}
+
+.icon {
+  font-size: 25px;
+}
+
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.card p {
+  font-size: 12px;
+  color: #888;
+}
+
+.info {
+  margin-top: 30px;
+  padding: 20px;
+  background: #191919;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.info p {
+  color: #999;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 0 15px;
+  color: #555;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.orange {
+  color: #ff6a00;
+}
+
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo">
+      SMOUK <span>HUB</span>
+    </div>
+    <div class="line"></div>
+    <div class="subtitle">OFFICIAL INFORMATION</div>
+  </header>
+
+  <section class="hero">
+    <h2>Добро пожаловать</h2>
+    <p>
+      Добро пожаловать в SMOUK HUB.
+      Здесь собрана основная информация
+      о нашем проекте.
+    </p>
+  </section>
+
+  <h2 class="section-title">
+    <span class="orange">/</span> НАВИГАЦИЯ
+  </h2>
+
+  <div class="card">
+    <div class="icon">📢</div>
+    <div>
+      <h3>Новости</h3>
+      <p>Информация и объявления проекта</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="icon">⚡</div>
+    <div>
+      <h3>О проекте</h3>
+      <p>Информация о SMOUK HUB</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="icon">💬</div>
+    <div>
+      <h3>Поддержка</h3>
+      <p>Связь с администрацией</p>
+    </div>
+  </div>
+
+  <div class="info">
+    <h3 style="margin-bottom:12px">
+      SMOUK <span class="orange">HUB</span>
+    </h3>
+    <p>
+      Современный стиль.<br>
+      Удобство. Минимализм.<br>
+      Всё в одном месте.
+    </p>
+  </div>
+
+  <footer>
+    SMOUK HUB © 2026
+  </footer>
+
+</div>
+
+<script>
+const tg = window.Telegram?.WebApp;
+
+if (tg) {
+  tg.ready();
+  tg.expand();
+  tg.setHeaderColor("#101010");
+  tg.setBackgroundColor("#101010");
+}
+</script>
+
+</body>
+</html>
